@@ -17,7 +17,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: activout/setup-whiterabbit@v0.6.1
+      - uses: activout/setup-whiterabbit@v0.6.2
         with:
           server: https://whiterabbit.example.com
       - run: rabbit -- apps list
@@ -31,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     enable-openid-connect: true # Forgejo ignores `permissions: id-token: write`
     steps:
-      - uses: https://github.com/activout/setup-whiterabbit@v0.6.1
+      - uses: https://github.com/activout/setup-whiterabbit@v0.6.2
         with:
           server: https://whiterabbit.example.com
       - run: rabbit -- apps list
