@@ -25,7 +25,7 @@ runs:
     - name: Install BunnyCLI and rabbit
       shell: sh
       env:
-        RABBIT_VERSION: v0.6.2
+        RABBIT_VERSION: v0.6.3
         TESTED_BUNNY_CLI_VERSION: 0.25.0 # the version this rabbit release is tested with; change it only here
         INPUT_SERVER: ${{ inputs.server }}
         INPUT_BUNNY_CLI_VERSION: ${{ inputs.bunny-cli-version }}
